@@ -33,7 +33,7 @@
     "unified": "^11.0.5"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "^6.0.0",
+    "@trivago/prettier-plugin-sort-imports": "^6.1.2",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^20.16.1",
     "@types/pinyin": "^2.10.2",
